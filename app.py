@@ -37,6 +37,7 @@ similarity = pickle.load(open('similarity.pkl', 'rb'))
 
 
 st.title('Movie Recommender System')
+st.text('@lion Coder')
 
 selected_movies_name = st.selectbox(
     'How would you like to do?',
